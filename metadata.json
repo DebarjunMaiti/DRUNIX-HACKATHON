@@ -1,0 +1,6 @@
+{
+  "name": "DRUNIX HACKATHON 2026",
+  "description": "Official registration portal for DRUNIX Hackathon 2026. Innovate. Build. Collaborate. Transform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
